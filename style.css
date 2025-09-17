@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0 auto;
+    font-size: 8em;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 15%;
+    background-color: rgb(216, 159, 178);
+}
